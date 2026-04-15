@@ -1,0 +1,7 @@
+interface:
+  display_name: "A股涨跌统计"
+  short_description: "统计A股近1年/3个月/1个月涨跌家数"
+  default_prompt: "使用 $a-share-rise-fall-counter 统计当前时间点相对近一年、近三个月、近一个月的 A 股上涨、下跌、平盘和排除家数。"
+
+policy:
+  allow_implicit_invocation: true
